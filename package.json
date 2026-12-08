@@ -1,0 +1,22 @@
+{
+  "name": "wa-asticker-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp native Voice Sticker bot: reply to a video with .asticker.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check src/whatsapp.js && node --check src/telegram.js && node --check src/handler.js && node --check src/parse.js && node --check src/media.js && node --check src/sticker.js && node --check src/web.js && node --check src/log.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.1.1",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.38.3",
+    "pino": "8.21.0",
+    "qrcode": "1.5.4",
+    "wa-sound-sticker": "1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0 <23.0.0"
+  }
+}
